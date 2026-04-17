@@ -9,7 +9,7 @@
 
 ---
 
-## 🧑‍💻 Hi, I'm Muhammad Ali Fayyaz
+## 🧑‍💻 Hi, I'm Muhammad Ali
 
 **Software Engineering graduate** from the University of Central Punjab, Lahore (2025), with production-grade experience across **Data Science**, **Machine Learning**, **Software Quality Assurance**, and **Web Development**.
 
@@ -17,7 +17,7 @@ I don't just build notebooks — I build and **deploy working solutions**.
 
 ```python
 profile = {
-    "name"     : "Muhammad Ali Fayyaz",
+    "name"     : "Muhammad Ali",
     "location" : "Lahore, Pakistan 🇵🇰",
     "education": "BS Software Engineering · UCP Lahore · 2025",
     "roles"    : ["Data Scientist", "ML Engineer", "SQA Engineer", "Web Developer"],
