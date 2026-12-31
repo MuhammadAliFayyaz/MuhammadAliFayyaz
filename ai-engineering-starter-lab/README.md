@@ -10,6 +10,16 @@ These are **AI-assisted learning prototypes**, not commercial products or eviden
 | [02 · Document Q&A Assistant](02-document-qa/) | Answer a question from relevant pieces of local documents. | Retrieval, grounding, source citations, abstention |
 | [03 · Prompt Evaluation Lab](03-prompt-eval/) | Compare two prompt designs using labeled examples. | Prompt engineering, test cases, evaluation metrics |
 
+## Standalone GitHub repositories
+
+Each project now also has its own public repository, with the full code, tests, and instructions:
+
+- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant)
+- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant)
+- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab)
+
+The combined lab below remains available for running all 37 tests together.
+
 ## Getting started (Windows / VS Code)
 
 1. Install Python 3.11 or newer if you do not already have Python.
