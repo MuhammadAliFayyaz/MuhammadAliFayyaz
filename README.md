@@ -37,9 +37,9 @@ I am open to internships and entry-level opportunities in AI engineering, machin
 
 Three AI-assisted, beginner-friendly Python prototypes exploring reliable LLM application workflows:
 
-- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/01-issue-triage) — structured JSON and validation.
-- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/02-document-qa) — retrieval, source citations, and abstention.
-- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/03-prompt-eval) — prompt comparisons, labeled examples, and evaluation.
+- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant) — structured JSON and validation.
+- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant) — retrieval, source citations, and abstention.
+- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab) — prompt comparisons, labeled examples, and evaluation.
 
 **Verified:** 37 unit tests passed locally. Offline demonstrations and mocked API handling were tested; live model calls were not verified.
 
