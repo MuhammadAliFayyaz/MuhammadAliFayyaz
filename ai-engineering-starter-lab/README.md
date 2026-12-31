@@ -1,32 +1,30 @@
 # AI Engineering Starter Lab
 
-Three small, Python-first practice projects for learning the fundamentals of reliable LLM applications, inspired by real software quality-assurance work.
+**Start here if you are completely new to AI engineering.** You only need basic Python: strings, lists, dictionaries, if statements and loops. Each project has a small `beginner.py` demo, with an optional deeper version for later. The three projects are AI-assisted learning prototypes, not professional AI engineering work.
 
-These are **AI-assisted learning prototypes**, not commercial products or evidence of professional AI engineering employment. Each project is designed to be run, modified, tested and independently explained by a beginner. All examples use fictional data.
+## Start with one project at a time
 
-| Project | Problem | Concepts |
+| Project | In everyday words | First script |
 |---|---|---|
-| [01 · Issue Triage Assistant](01-issue-triage/) | Turn a messy bug report into an organized record. | LLM API requests, structured JSON, validation |
-| [02 · Document Q&A Assistant](02-document-qa/) | Answer a question from relevant pieces of local documents. | Retrieval, grounding, source citations, abstention |
-| [03 · Prompt Evaluation Lab](03-prompt-eval/) | Compare two prompt designs using labeled examples. | Prompt engineering, test cases, evaluation metrics |
+| [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant) | Sort a software bug into a category, like organizing a complaint. | `beginner.py` |
+| [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant) | Find a simple answer in supplied notes. | `beginner.py` |
+| [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab) | Count how many example answers are correct. | `beginner.py` |
 
-## Standalone GitHub repositories
+Download one repository using **Code → Download ZIP**, extract it, open that folder in VS Code, and run `py beginner.py` in the terminal (use `python beginner.py` if needed). Read its README for a worked example and explanation. Do not rush into the advanced code.
 
-Each project now also has its own public repository, with the full code, tests, and instructions:
+**Important:** the first scripts are intentionally simple offline rule-based or mock demonstrations. They teach how an AI application organizes inputs and outputs. They are not real LLM inference; use the optional LLM integration once you understand the flow.
 
-- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant)
-- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant)
-- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab)
+## Optional next level
 
-The combined lab below remains available for running all 37 tests together.
+The previous versions are preserved, with advanced documentation, unit tests, and an optional free-model API integration. The combined lab below remains available for those who want to run everything together.
 
-## Getting started (Windows / VS Code)
+## Combined lab setup (optional)
 
 1. Install Python 3.11 or newer if you do not already have Python.
 2. Download this repository using **Code → Download ZIP** on GitHub, then extract it; or clone it with Git.
 3. Inside the extracted GitHub profile repository, find the **ai-engineering-starter-lab** folder. Open that folder in VS Code and open **Terminal → New Terminal**.
 4. Run `py --version` to confirm Python is available.
-5. Open each project README in order and follow its run and test commands.
+5. Open each project README; start with beginner.py, then follow optional advanced instructions.
 6. From this root folder, run `py check_all.py` to execute all three unit test suites.
 
 The default demonstrations work offline, without an API key or paid services. A deterministic demo is useful for learning the workflow and testing application logic, but it is **not** a trained AI model and cannot measure a real LLM's quality.
@@ -47,7 +45,7 @@ For an interview: show a working demo, describe what you personally changed or l
 
 ## Verification
 
-All 37 unit tests passed locally (12 issue triage, 15 document Q&A, 10 prompt evaluation). The offline CLI demonstrations were executed. API response and error handling were tested using mocks; live model calls were not made.
+All 37 unit tests for the earlier full versions passed locally (12 issue triage, 15 document Q&A, 10 prompt evaluation). The offline CLI demonstrations were executed. API response and error handling were tested using mocks; live model calls were not made.
 
 ## Next steps
 
