@@ -31,6 +31,20 @@ I am open to internships and entry-level opportunities in AI engineering, machin
 
 **Currently learning:** LLM APIs, prompt design, tool calling, structured outputs, retrieval-augmented generation (RAG), and AI evaluation.
 
+## Featured learning project
+
+### [AI Engineering Starter Lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab)
+
+Three AI-assisted, beginner-friendly Python prototypes exploring reliable LLM application workflows:
+
+- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/01-issue-triage) — structured JSON and validation.
+- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/02-document-qa) — retrieval, source citations, and abstention.
+- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab/03-prompt-eval) — prompt comparisons, labeled examples, and evaluation.
+
+**Verified:** 37 unit tests passed locally. Offline demonstrations and mocked API handling were tested; live model calls were not verified.
+
+[Explore the learning lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab)
+
 ## Selected projects
 
 | Project | Overview |
