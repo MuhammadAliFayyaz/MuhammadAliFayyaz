@@ -31,17 +31,17 @@ I am open to internships and entry-level opportunities in AI engineering, machin
 
 **Currently learning:** LLM APIs, prompt design, tool calling, structured outputs, retrieval-augmented generation (RAG), and AI evaluation.
 
-## Featured learning project
+## Beginner Python learning projects
 
 ### [AI Engineering Starter Lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab)
 
-Three AI-assisted, beginner-friendly Python prototypes exploring reliable LLM application workflows:
+Three AI-assisted practice projects for building Python foundations before moving toward applied AI. Start with the simple beginner demo using fictional inputs; no API key is needed.
 
-- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant) — structured JSON and validation.
-- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant) — retrieval, source citations, and abstention.
-- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab) — prompt comparisons, labeled examples, and evaluation.
+- [Issue Triage Assistant](https://github.com/MuhammadAliFayyaz/issue-triage-assistant) — practice organizing bug reports with Python.
+- [Document Q&A Assistant](https://github.com/MuhammadAliFayyaz/document-qa-assistant) — practice finding answers in a small set of sample text.
+- [Prompt Evaluation Lab](https://github.com/MuhammadAliFayyaz/prompt-evaluation-lab) — practice comparing a sample response with an expected answer.
 
-**Verified:** 37 unit tests passed locally. Offline demonstrations and mocked API handling were tested; live model calls were not verified.
+Each repository includes optional next-level code for further learning. This is beginner practice, not professional AI engineering experience. Real LLM API usage has not been verified.
 
 [Explore the learning lab](https://github.com/MuhammadAliFayyaz/MuhammadAliFayyaz/tree/main/ai-engineering-starter-lab)
 
